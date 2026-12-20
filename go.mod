@@ -1,4 +1,4 @@
-module changeme
+module bytedeck
 
 go 1.26.0
 
